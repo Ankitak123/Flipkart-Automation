@@ -1,0 +1,72 @@
+{
+    "actions": [
+        {
+            "COMMAND": null,
+            "RESPONSE": null
+        },
+        {
+            "COMMAND": "[1773338987.685][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [  ],\n            \"extensions\": [  ]\n         }\n      } ]\n   }\n}\n",
+            "RESPONSE": "[1773338988.654][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"109.0.5414.168\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"109.0.5414.74 (e7c5703604daa9cc128ccf5a5d3e993513758913-refs/branch-heads/5414@{#1172})\",\n         \"userDataDir\": \"C:\\\\Users\\\\Ankesh\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir13192_1255706568\"\n      },\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:25247\"\n      },\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:virtualAuthenticators\": true\n   },\n   \"sessionId\": \"d52a53b7060872dd3d57c70d44511ec8\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773338988.716][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND MaximizeWindow {\n}\n",
+            "RESPONSE": "[1773338988.831][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE MaximizeWindow {\n   \"height\": 744,\n   \"width\": 1382,\n   \"x\": -8,\n   \"y\": -8\n}\n"
+        },
+        {
+            "COMMAND": "[1773338988.838][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com/\"\n}\n",
+            "RESPONSE": "[1773338990.507][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE Navigate\n"
+        },
+        {
+            "COMMAND": "[1773338990.511][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[@role='button']\"\n}\n",
+            "RESPONSE": "[1773338990.529][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@role='button']\"}\n  (Session info: chrome=109.0.5414.168)\n"
+        },
+        {
+            "COMMAND": "[1773338991.035][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[@role='button']\"\n}\n",
+            "RESPONSE": "[1773338991.077][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@role='button']\"}\n  (Session info: chrome=109.0.5414.168)\n"
+        },
+        {
+            "COMMAND": "[1773338991.583][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[@role='button']\"\n}\n",
+            "RESPONSE": "[1773338991.597][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@role='button']\"}\n  (Session info: chrome=109.0.5414.168)\n"
+        },
+        {
+            "COMMAND": "[1773338992.106][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[@role='button']\"\n}\n",
+            "RESPONSE": "[1773338994.895][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//span[@role='button']\"}\n  (Session info: chrome=109.0.5414.168)\n"
+        },
+        {
+            "COMMAND": "[1773338995.404][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[@role='button']\"\n}\n",
+            "RESPONSE": "[1773338995.483][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f88d1f91-78d8-434a-a646-2475f22b9d07\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773338995.603][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND IsElementEnabled {\n   \"id\": \"f88d1f91-78d8-434a-a646-2475f22b9d07\"\n}\n",
+            "RESPONSE": "[1773338995.631][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE IsElementEnabled true\n"
+        },
+        {
+            "COMMAND": "[1773338995.640][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND ClickElement {\n   \"id\": \"f88d1f91-78d8-434a-a646-2475f22b9d07\"\n}\n",
+            "RESPONSE": "[1773338995.851][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE ClickElement\n"
+        },
+        {
+            "COMMAND": "[1773338995.856][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1773338995.945][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"9c5dbc26-0749-41ab-a9bc-72c39a167ee5\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773338995.950][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND ClearElement {\n   \"id\": \"9c5dbc26-0749-41ab-a9bc-72c39a167ee5\"\n}\n",
+            "RESPONSE": "[1773338996.107][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE ClearElement\n"
+        },
+        {
+            "COMMAND": "[1773338996.110][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND TypeElement {\n   \"id\": \"9c5dbc26-0749-41ab-a9bc-72c39a167ee5\",\n   \"text\": \"Coffee Mug\",\n   \"value\": [ \"C\", \"o\", \"f\", \"f\", \"e\", \"e\", \" \", \"M\", \"u\", \"g\" ]\n}\n",
+            "RESPONSE": "[1773338996.291][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1773338996.295][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND TypeElement {\n   \"id\": \"9c5dbc26-0749-41ab-a9bc-72c39a167ee5\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1773338999.054][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE TypeElement\n"
+        },
+        {
+            "COMMAND": "[1773338999.060][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[@class='buvtMR' and contains(text(),'4')]\"\n}\n",
+            "RESPONSE": "[1773338999.108][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"44c51d2c-45b4-4512-bc19-853040043306\"\n}\n"
+        },
+        {
+            "COMMAND": "[1773338999.128][INFO]: [d52a53b7060872dd3d57c70d44511ec8] COMMAND ClickElement {\n   \"id\": \"44c51d2c-45b4-4512-bc19-853040043306\"\n}\n",
+            "RESPONSE": "[1773338999.306][INFO]: [d52a53b7060872dd3d57c70d44511ec8] RESPONSE ClickElement\n"
+        }
+    ]
+}

@@ -19,7 +19,7 @@ public class TestCases {
 
     WebDriver driver;
     WebDriverWait wait;
-
+    //start browser
     public void startBrowser() {
         System.setProperty("webdriver.chrome.driver", "chromedriver.exe");
         System.setProperty("webdriver.chrome.logfile", "build/chromedriver.log");
